@@ -1,0 +1,18 @@
+<view class="container">
+  <scroll-view class="msg-list" scroll-y scroll-top="{{scrollTop}}">
+    <view class="msg-item {{item.type}}" wx:for="{{msgList}}" wx:key="index">
+      <!-- 对方/机器人头像 -->
+      <image wx:if="{{item.type === 'other'}}" src="/images/server.png" class="avatar"></image>
+      
+      <view class="msg-content">{{item.content}}</view>
+      
+      <!-- 自己头像 -->
+      <image wx:if="{{item.type === 'me'}}" src="/images/me.png" class="avatar"></image>
+    </view>
+  </scroll-view>
+
+  <view class="input-box">
+    <input placeholder="输入消息..." value="{{inputVal}}" bindinput="onInput" />
+    <button bindtap="sendMsg">发送</button>
+  </view>
+</view>

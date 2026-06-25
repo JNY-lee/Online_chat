@@ -1,0 +1,53 @@
+.container{
+  padding: 20rpx;
+  height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+.msg-list{
+  flex:1;
+  margin-bottom:20rpx;
+}
+.msg-item{
+  margin:10rpx 0;
+  display:flex;
+  align-items: flex-start; /* 头像和气泡顶部对齐 */
+}
+.msg-item.me{
+  justify-content: flex-end;
+}
+.msg-item.other{
+  justify-content: flex-start;
+}
+.msg-content{
+  padding:20rpx;
+  border-radius:30rpx;
+  background:#eee;
+  max-width:60%;
+}
+.msg-item.me .msg-content{
+  background:#07c160;
+  color:#fff;
+}
+.input-box{
+  display:flex;
+}
+input{
+  flex:1;
+  border:1rpx solid #ddd;
+  border-radius:50rpx;
+  padding:0 20rpx;
+  margin-right:10rpx;
+}
+button{
+  padding:0 20rpx;
+}
+
+/* ========== 新增头像样式 ========== */
+.avatar {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  margin: 0 15rpx;
+}
